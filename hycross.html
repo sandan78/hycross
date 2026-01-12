@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Toyota Innova Hycross</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== BODY ANIMATION ===== */
+body {
+    background: linear-gradient(120deg, #000000, #1a1a1a, #b30000);
+    background-size: 300% 300%;
+    animation: bgMove 10s infinite alternate;
+    color: white;
+}
+
+/* Background animation */
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    animation: fadeDown 1.5s ease;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #ff3c3c;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Text animation */
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.car-box {
+    width: 320px;
+    height: 180px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #ff0000, #660000);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    animation: carFloat 3s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes carFloat {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+/* ===== FEATURES ===== */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 60px 40px;
+}
+
+.feature-card {
+    background: rgba(255,255,255,0.1);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.4s, background 0.4s;
+    animation: fadeUp 1.5s ease;
+}
+
+.feature-card:hover {
+    transform: scale(1.1);
+    background: rgba(255, 0, 0, 0.4);
+}
+
+.feature-card h3 {
+    color: #ff4d4d;
+    margin-bottom: 10px;
+}
+
+/* Fade up animation */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== BUTTON ===== */
+.cta {
+    text-align: center;
+    padding-bottom: 60px;
+}
+
+.cta a {
+    text-decoration: none;
+    padding: 15px 35px;
+    color: white;
+    border: 2px solid #ff3c3c;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    transition: background 0.4s, box-shadow 0.4s;
+}
+
+.cta a:hover {
+    background: #ff3c3c;
+    box-shadow: 0 0 20px #ff3c3c;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.4);
+    font-size: 0.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Toyota Innova Hycross</h1>
+    <p>Hybrid Luxury • Powerful Performance • Advanced Safety</p>
+</header>
+
+<section class="hero">
+    <div class="car-box"></div>
+</section>
+
+<section class="features">
+    <div class="feature-card">
+        <h3>Hybrid Technology</h3>
+        <p>High fuel efficiency with eco-friendly hybrid engine.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>Luxury Interior</h3>
+        <p>Premium seating with advanced comfort features.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>Safety First</h3>
+        <p>Toyota Safety Sense with multiple airbags.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>Power Performance</h3>
+        <p>Strong acceleration with smooth drive dynamics.</p>
+    </div>
+</section>
+
+<div class="cta">
+    <a href="#">Book a Test Drive</a>
+</div>
+
+<footer>
+    © 2026 Toyota Innova Hycross | Demo Website
+</footer>
+
+</body>
+</html>
